@@ -1,5 +1,7 @@
 # Learning Resources
 
+This is the shared source library: original links, reference material, and resources useful to everyone. Keep personal answers and links selected to address an individual's answer gaps in [dated answer files](../answers/README.md). Link to original material rather than copying or republishing it here.
+
 Use original sources. Lessons assign manageable portions rather than entire courses.
 
 | Resource | Purpose |

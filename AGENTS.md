@@ -13,3 +13,12 @@ This is Vikrant Nalawade's public AI Architect Learning Journey. Use it for futu
 - Before a requested commit/push, review changes, check local links, verify repository access, and stage only intended files.
 - Author and committer: Vikrant Nalawade <vikrant.nalawade99@gmail.com>. Never add assistant co-authorship or generation attribution to commits, PRs, tags, or release notes.
 - Do not rewrite published history or change repository access without explicit authorization.
+
+## Shared lessons and personal answers
+
+- Keep shared source links in resources/ and broadly applicable explanations in daily-notes/. Use examples across everyday life, education, retail, recommendations, document search, and customer service; do not tailor the shared curriculum to the maintainer's existing operations knowledge.
+- Store personal submissions in answers/YYYY-MM-DD/day-NN-topic.md, dated by the actual study session in Asia/Kolkata. Multiple sessions may refer to the same lesson; never replace earlier sessions silently.
+- Keep the learner's answers and observations separate from maintainer feedback, corrections, and answer-specific follow-up resources. Never present a corrected answer as the learner's original answer.
+- Ask for current lesson, actual study time, own-word explanations, observations, and doubts at the daily 8:00 PM IST check-in. Scheduling is managed by the app, not this repository.
+- The user has authorised ongoing commits and pushes of submitted learning answers and required progress/resource updates. Check for unrelated edits and confidential data, verify access, validate links, then commit as the user. Do not commit empty answer placeholders on every reminder.
+- If no answer has arrived, leave progress pending. Never advance a day solely because a calendar day elapsed. Add dated answer links to PROGRESS.md when actual submissions exist.

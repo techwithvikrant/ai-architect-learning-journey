@@ -16,7 +16,7 @@ Write the hypothesis before running the experiment.
 
 ## Actual observations
 
-Not recorded.
+Record personal results in the dated answer file, with a link to this shared experiment.
 
 ## Limitations and next questions
 

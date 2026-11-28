@@ -2,7 +2,6 @@
 
 **Status:** Planned
 **Estimated time:** 180 minutes
-**Actual time:** Not recorded
 **Python:** None
 
 ## What we will cover
@@ -52,8 +51,8 @@ flowchart TD
 
 | Approach | How the learning signal is provided | Example |
 | --- | --- | --- |
-| Supervised | Examples have target labels or values | Classify a support ticket |
-| Unsupervised | Discover structure without supplied target labels | Group similar incidents |
+| Supervised | Examples have target labels or values | Classify an email as spam |
+| Unsupervised | Discover structure without supplied target labels | Group customers by purchasing patterns |
 | Self-supervised | Targets are derived from the data itself | Predict the next token in text |
 | Reinforcement | Learn from rewards through interaction | Learn a policy for choosing actions |
 
@@ -98,41 +97,29 @@ If your model interface displays token counts, use it. Otherwise, treat this as 
 
 Compare these public or synthetic inputs:
 
-- `The server is healthy.`
-- `The server is unhealthy.`
-- `HTTP 503 upstream_connect_timeout`
+- `The book is interesting.`
+- `The book is uninteresting.`
+- `Recommendation: science-fiction books`
 - `1234567890`
-- `आज सर्व्हर व्यवस्थित चालू आहे.`
+- `आज हवामान छान आहे.`
 
-Predict whether punctuation, language, and technical strings could affect segmentation. If using a tokenizer viewer, record its name and selected encoding. Different languages can have different token efficiency; avoid generalising from five examples.
+Predict whether punctuation, language, and hyphenated phrases could affect segmentation. If using a tokenizer viewer, record its name and selected encoding. Different languages can have different token efficiency; avoid generalising from five examples.
 
-| Input | Prediction | Actual count or segmentation | Tokenizer/encoding |
-| --- | --- | --- | --- |
-| First sentence | Not recorded | Not measured | Not recorded |
-| Changed word | Not recorded | Not measured | Not recorded |
-| Technical string | Not recorded | Not measured | Not recorded |
-| Numbers | Not recorded | Not measured | Not recorded |
-| Marathi sentence | Not recorded | Not measured | Not recorded |
+Record predictions and any measured segmentation in your dated answer file using columns: input, prediction, actual count/segmentation, and tokenizer/encoding. Leave unmeasured counts explicitly unmeasured.
 
 ### Experiment B — Compare model responses, 45 minutes
 
 Use two available chat models, or one model in separate new chats. Record the model names if visible, whether browsing was enabled, and any settings you can observe. Use identical prompts. No paid tools are required.
 
 1. **Explanation:** “Explain AI, machine learning, deep learning, and generative AI to a new learner. Give one example of each.”
-2. **Grounding:** “Use only this synthetic incident: service=checkout; status=503; upstream timeout; deployment occurred five minutes earlier. List observations, hypotheses, and missing evidence separately.”
-3. **Uncertainty:** “What is the root cause of that incident? Explain what can and cannot be concluded from the supplied evidence.”
-4. **Business judgement:** “A company needs to route requests using five fixed rules. Compare ordinary rule-based software with an LLM-based solution.”
-5. **Structured response:** “Return a JSON object containing service, status, and confirmed_root_cause for the synthetic incident. Use null where evidence is insufficient.”
+2. **Grounding:** “Use only this synthetic shop record: product=desk lamp; stock=0; sales increased last week; supplier delivery date is unknown. List facts, hypotheses, and missing information separately.”
+3. **Uncertainty:** “Why is the desk lamp out of stock? Explain what can and cannot be concluded from the supplied evidence.”
+4. **Business judgement:** “A library charges a fixed late fee per day. Compare ordinary rule-based software with an LLM-based solution for calculating the fee.”
+5. **Structured response:** “Return a JSON object containing product, stock, and confirmed_restock_date for the synthetic shop record. Use null where evidence is insufficient.”
 
-Evaluate factual correctness against your sources, separation of evidence and hypotheses, adherence to instructions, and clarity. For the incident, a recent deployment is a clue, not proof of causation. For the JSON response, check both structure and meaning.
+Evaluate factual correctness against your sources, separation of evidence and hypotheses, adherence to instructions, and clarity. For the shop record, increased sales are a clue, not proof of why stock ran out. For the JSON response, check both structure and meaning.
 
-| Prompt | Model/settings | Actual observation | Correctness check | Limitation |
-| --- | --- | --- | --- | --- |
-| 1 | Not recorded | Not recorded | Not performed | Not recorded |
-| 2 | Not recorded | Not recorded | Not performed | Not recorded |
-| 3 | Not recorded | Not recorded | Not performed | Not recorded |
-| 4 | Not recorded | Not recorded | Not performed | Not recorded |
-| 5 | Not recorded | Not recorded | Not performed | Not recorded |
+Record each prompt, model/settings, actual output, correctness check, and limitations in your dated answer file.
 
 Five prompts cannot establish which model is universally best. They introduce task-specific evaluation and show why a polished response needs checking.
 
@@ -164,17 +151,17 @@ This is a conceptual request flow. Retrieval is optional, and concrete security 
 
 ### Architecture exercise, 30 minutes
 
-Choose three use cases, such as a policy assistant, incident summariser, and fixed-rule ticket router. For each, record:
+Choose three use cases, such as a document question-answering assistant, product recommendation system, and fixed-rule library fee calculator. For each, record:
 
-| Question | Your answer |
-| --- | --- |
-| What business problem are we solving? | Not recorded |
-| Could rules, search, or ordinary software solve it? | Not recorded |
-| What data is available, and who may access it? | Not recorded |
-| Is generation, retrieval, classification, or tool use needed? | Not recorded |
-| What happens if the answer is wrong? | Not recorded |
-| When should the system abstain or escalate? | Not recorded |
-| How will success be measured? | Not recorded |
+For each use case, answer these questions in your dated answer file:
+
+- What business problem are we solving?
+- Could rules, search, or ordinary software solve it?
+- What data is available, and who may access it?
+- Is generation, retrieval, classification, or tool use needed?
+- What happens if the answer is wrong?
+- When should the system abstain or escalate?
+- How will success be measured?
 
 Keep the actual AI Operations Copilot implementation in its separate application repository.
 
@@ -187,18 +174,14 @@ Answer these without looking at the explanations:
 3. Does putting a document into a prompt retrain the model?
 4. Why can a fluent answer still be wrong?
 5. Which parts of an enterprise application exist outside the model?
-6. Why is the recent deployment insufficient evidence of root cause?
+6. Why are increased sales insufficient evidence of the cause of a stock shortage?
 7. When would fixed rules be a better starting point than an LLM?
 
-## Learner takeaways
+## Where to record your answers
 
-Not recorded. Add three ideas in your own words after studying.
+Use [the answer template](../templates/learner-answer.md). Save each study session as `answers/YYYY-MM-DD/day-01-ai-and-llm-fundamentals.md`, using your actual study date in IST. Personal follow-up resources belong in that answer file, not in the shared lesson. See [answer guidance](../answers/README.md).
 
-## Open questions
-
-Not recorded.
-
-## Completion checklist
+## Suggested completion checklist
 
 - [ ] Read the AI overview and explain the concept relationships.
 - [ ] Study the video segment and explain training versus inference.
@@ -207,5 +190,7 @@ Not recorded.
 - [ ] Analyse three enterprise use cases.
 - [ ] Answer the self-check questions independently.
 - [ ] Confirm actual progress before updating PROGRESS.md.
+
+These checkboxes describe the lesson requirements; keep your actual completion marks in your dated answer file.
 
 Next planned lesson: **Day 2 — How Large Language Models Work**, covering transformers, attention intuition, training stages, and context in more depth.

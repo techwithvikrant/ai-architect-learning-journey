@@ -2,7 +2,6 @@
 
 **Status:** Planned
 **Estimated time:** 180 minutes
-**Actual time:** Not recorded
 **Python:** None unless essential; optional exploration capped at ten minutes.
 
 ## What we will cover
@@ -37,10 +36,6 @@ Add a Mermaid diagram and explain its boundaries.
 
 Specify inputs, steps, expected behaviour, and checks using public or synthetic data.
 
-## Learner observations
-
-Not recorded. Keep actual results separate from expectations.
-
 ## Enterprise use cases and trade-offs
 
 Consider alternatives, business value, security, failure consequences, evaluation, latency, and cost.
@@ -49,9 +44,9 @@ Consider alternatives, business value, security, failure consequences, evaluatio
 
 Add questions requiring explanations in the learner's own words.
 
-## Open questions
+## Answer collection
 
-Not recorded.
+Keep learner answers, observations, open questions, feedback, and targeted follow-up resources in `answers/YYYY-MM-DD/day-NN-topic.md` using the actual study date in IST. Use [the answer template](learner-answer.md). Shared lesson content must remain broadly applicable.
 
 ## Completion checklist
 
