@@ -5,7 +5,7 @@ This proposed 52-lesson sequence follows a concept-first approach. Day numbers a
 | Day | What we will cover |
 | --- | --- |
 | 1 | AI and LLM fundamentals; tokens; models versus applications |
-| 2 | How LLMs work: training, inference, transformers, context |
+| 2 | LLM APIs, post-training, context, sampling, inference and enterprise architecture (video-first; later lessons deepen these topics) |
 | 3 | Prompting, examples, structured outputs, validation |
 | 4 | Embeddings, vectors, similarity, semantic search |
 | 5 | RAG overview and retrieval versus fine-tuning |

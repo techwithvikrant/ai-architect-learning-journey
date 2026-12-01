@@ -1,6 +1,8 @@
 # Day 2 — How Large Language Models Work
 
-**Status:** Planned
+**Status:** Published reference material
+
+The revised [video-first Day 2 lesson](day-02-llm-apis-and-architecture/README.md) covers LLM APIs, assistant behavior and enterprise architecture. This earlier transformer-focused lesson is preserved as supplemental background.
 
 **Estimated time:** 180 minutes
 

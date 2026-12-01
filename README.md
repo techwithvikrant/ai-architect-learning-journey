@@ -17,7 +17,7 @@ Basic computer literacy is enough to begin. Basic Python familiarity helps later
 | Day | What we will cover | Status | Notes |
 | --- | --- | --- | --- |
 | 1 | AI landscape, LLM basics, tokens, limitations, enterprise use cases | Available | [Day 1](daily-notes/day-01-ai-and-llm-fundamentals.md) |
-| 2 | Transformers, attention, training stages, context, and generation | Available | [Day 2](daily-notes/day-02-how-large-language-models-work.md) |
+| 2 | LLM APIs, assistant behavior, context, inference and enterprise architecture | Available | [Day 2](daily-notes/day-02-llm-apis-and-architecture/README.md) |
 
 This index tracks lesson availability. Personal completion is tracked separately in [Progress](PROGRESS.md). Published lessons are plans and reference material, not evidence of completed study. Future lessons will be added progressively from the roadmap.
 
