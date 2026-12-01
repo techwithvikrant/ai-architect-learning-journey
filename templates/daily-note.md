@@ -4,6 +4,8 @@
 **Estimated time:** 180 minutes
 **Python:** None unless essential; optional exploration capped at ten minutes.
 
+Preserve the corresponding chat lesson in full: same examples, preparation steps, prompts, exercises and explanations. Put videos first when provided, including exact watch ranges and duration. Translate interactive elements into tables, worked examples or Mermaid diagrams; retain useful supporting files without requiring readers to assemble the lesson across pages.
+
 ## What we will cover
 
 List concrete learning objectives.

@@ -24,3 +24,9 @@ This is Vikrant Nalawade's public AI Architect Learning Journey. Use it for futu
 - If no answer has arrived, leave progress pending. Never advance a day solely because a calendar day elapsed. Add dated answer links to PROGRESS.md when actual submissions exist.
 - If the learner explicitly reports finishing a lesson without supplying detailed answers, record Completed — self-reported, identify the missing evidence, and do not claim assessment or invent results. Proceed when the learner requests the next day.
 - When asked for any day, deliver the complete, clearly formatted lesson in the chat, not just a repository link or first section. Include objectives, prerequisites, a timed plan, direct primary video/reading links with scope, accessible explanations, diagrams, guided activities, enterprise trade-offs, self-check questions, and an answer submission format. Keep the shared repository lesson aligned with that response.
+
+## Chat and GitHub lesson consistency
+
+- Preserve the lesson delivered in chat on GitHub as completely as possible: sequence, depth, examples, analogies, preparation guide, exact prompts, code, watch ranges, exercises, assessment and takeaways. Do not silently replace it with a summary or different example.
+- Make the numbered lesson README readable as a complete lesson; supporting files may provide alternate navigation. Convert unsupported interactive elements to useful tables, worked examples and Mermaid diagrams.
+- Keep setup instructions current, exact and verified; explain necessary corrections to historical chat code. State any missing source context instead of claiming exact parity. Keep real credentials and personal measurements out of shared examples.
